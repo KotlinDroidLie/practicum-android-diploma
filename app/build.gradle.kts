@@ -59,6 +59,14 @@ dependencies {
     androidTestImplementation(platform(libs.androidx.compose.bom))
     debugImplementation(libs.androidx.compose.ui.tooling)
 
+    // Coil (загрузка изображений)
+    implementation(libs.coil.compose)
+    implementation(libs.coil.network.okhttp)
+
+    // Koin (DI)
+    implementation(libs.koin.android)
+    implementation(libs.koin.androidx.compose)
+
     // Androidx
     implementation(libs.lifecycle.viewmodel.ktx)
     implementation(libs.coroutines.android)
