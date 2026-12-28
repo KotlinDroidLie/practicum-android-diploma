@@ -35,7 +35,8 @@ fun TeamInfoScreen(modifier: Modifier = Modifier) {
                 text = stringResource(id = R.string.team_screen_title),
                 style = MaterialTheme.typography.titleLarge
             )
-        }) { innerPadding ->
+        }
+    ) { innerPadding ->
         Column(
             modifier = Modifier
                 .fillMaxSize()
