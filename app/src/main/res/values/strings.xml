@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">Practicum-Android-Diploma</string>
+
+    <!-- Ошибки состояний  -->
+    <string name="text_no_internet">Нет интернета</string>
+    <string name="text_incorrect_search">Не удалось получить\n\n список вакансий</string>
+    <string name="text_incorrect_search_region">Такого региона нет</string>
+    <string name="text_empty_region">Не удалось получить список</string>
+    <string name="text_empty_vacancy">Вакансия не найдена или\n\n удалена</string>
+    <string name="text_error_server">Ошибка сервера</string>
+    <string name="text_empty_favorites">Список пуст</string>
+    <string name="text_error_favorites">Не удалось получить список вакансий</string>
+
 </resources>
