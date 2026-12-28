@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="Widget.App.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
-        <item name="android:background">@color/nav_bar_background</item>
+        <item name="android:background">@color/background</item>
         <item name="itemTextColor">@color/nav_selector</item>
         <item name="itemIconTint">@color/nav_selector</item>
         <item name="itemRippleColor">@android:color/transparent</item>
