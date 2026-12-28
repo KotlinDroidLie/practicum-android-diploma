@@ -21,46 +21,40 @@ import ru.practicum.android.diploma.core.ui.theme.DiplomaTheme
 
 @Composable
 fun TeamInfoScreen(modifier: Modifier = Modifier) {
-    Scaffold(
+    Column(
         modifier = modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
             .padding(horizontal = 16.dp, vertical = 19.dp)
-    ) { paddingValues ->
-        Column(
-            modifier
-                .padding(paddingValues)
-                .fillMaxSize()
-        ) {
+    ) {
+        Text(
+            color = MaterialTheme.colorScheme.onBackground,
+            text = stringResource(id = R.string.team_screen_title),
+            style = MaterialTheme.typography.titleLarge
+        )
+        Spacer(modifier = Modifier.height(43.dp))
+        Text(
+            color = MaterialTheme.colorScheme.onBackground,
+            text = stringResource(id = R.string.team_screen_subtitle),
+            style = MaterialTheme.typography.headlineLarge,
+        )
+        Spacer(modifier = Modifier.height(32.dp))
+        Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
             Text(
                 color = MaterialTheme.colorScheme.onBackground,
-                text = stringResource(id = R.string.team_screen_title),
-                style = MaterialTheme.typography.titleLarge
+                text = stringResource(id = R.string.text_first_student),
+                style = MaterialTheme.typography.titleMedium
             )
-            Spacer(modifier = Modifier.height(43.dp))
             Text(
                 color = MaterialTheme.colorScheme.onBackground,
-                text = stringResource(id = R.string.team_screen_subtitle),
-                style = MaterialTheme.typography.headlineLarge,
+                text = stringResource(id = R.string.text_second_student),
+                style = MaterialTheme.typography.titleMedium
             )
-            Spacer(modifier = Modifier.height(32.dp))
-            Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
-                Text(
-                    color = MaterialTheme.colorScheme.onBackground,
-                    text = stringResource(id = R.string.text_first_student),
-                    style = MaterialTheme.typography.titleMedium
-                )
-                Text(
-                    color = MaterialTheme.colorScheme.onBackground,
-                    text = stringResource(id = R.string.text_second_student),
-                    style = MaterialTheme.typography.titleMedium
-                )
-                Text(
-                    color = MaterialTheme.colorScheme.onBackground,
-                    text = stringResource(id = R.string.text_third_student),
-                    style = MaterialTheme.typography.titleMedium
-                )
-            }
+            Text(
+                color = MaterialTheme.colorScheme.onBackground,
+                text = stringResource(id = R.string.text_third_student),
+                style = MaterialTheme.typography.titleMedium
+            )
         }
     }
 }
