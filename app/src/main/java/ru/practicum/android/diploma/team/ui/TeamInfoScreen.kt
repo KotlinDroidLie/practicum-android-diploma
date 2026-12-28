@@ -24,9 +24,10 @@ private const val ScreenHorizontalPadding = 16
 @Composable
 fun TeamInfoScreen(modifier: Modifier = Modifier) {
     Scaffold(
+        modifier = modifier,
         topBar = {
             Text(
-                modifier = modifier.padding(
+                modifier = Modifier.padding(
                     horizontal = ScreenHorizontalPadding.dp,
                     vertical = ScreenVerticalPadding.dp
                 ),
