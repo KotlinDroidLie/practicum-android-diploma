@@ -3,13 +3,13 @@
     <item
         android:id="@+id/searchVacancyFragment"
         android:icon="@drawable/ic_navigation_main_24"
-        android:title="@string/nav_main"/>
+        android:title="@string/item_text_main"/>
     <item
         android:id="@+id/favoriteVacancyFragment"
         android:icon="@drawable/ic_favorites_full_24"
-        android:title="@string/nav_favourite"/>
+        android:title="@string/item_text_favorite"/>
     <item
         android:id="@+id/teamInfoFragment"
         android:icon="@drawable/ic_navigation_team_24"
-        android:title="@string/nav_team_info"/>
+        android:title="@string/item_text_team"/>
 </menu>
