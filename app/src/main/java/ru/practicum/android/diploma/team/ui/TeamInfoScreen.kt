@@ -42,7 +42,6 @@ fun TeamInfoScreen(modifier: Modifier = Modifier) {
                 color = MaterialTheme.colorScheme.onBackground,
                 text = stringResource(id = R.string.team_screen_subtitle),
                 style = MaterialTheme.typography.headlineLarge,
-                overflow = TextOverflow.Ellipsis
             )
             Spacer(modifier = Modifier.height(32.dp))
             Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
