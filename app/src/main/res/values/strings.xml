@@ -36,4 +36,12 @@
     <string name="place_work_label_region">Регион</string>
     <string name="place_work_btn_choose">Выбрать</string>
 
+    <string name="country_screen_title">Выбор страны</string>
+
+    <string name="region_screen_title">Выбор региона</string>
+    <string name="region_text_hint_field">Введите регион</string>
+
+    <string name="branch_screen_title">Выбор отрасли</string>
+    <string name="branch_text_hint_field">Введите отрасль</string>
+
 </resources>
