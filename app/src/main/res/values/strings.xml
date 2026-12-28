@@ -31,4 +31,9 @@
     <string name="filter_text_btn_apply">Применить</string>
     <string name="filter_text_btn_throw">Сбросить</string>
 
+    <string name="place_work_screen_title">Выбор места работы</string>
+    <string name="place_work_label_country">Страна</string>
+    <string name="place_work_label_region">Регион</string>
+    <string name="place_work_btn_choose">Выбрать</string>
+
 </resources>
