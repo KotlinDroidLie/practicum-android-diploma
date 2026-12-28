@@ -21,4 +21,14 @@
         <item quantity="other">Найдено %d вакансий</item>
     </plurals>
 
+    <!-- Фильтрация  -->
+    <string name="filter_screen_title">Настройки фильтрации</string>
+    <string name="filter_text_label_work">Место работы</string>
+    <string name="filter_text_label_branch">Отрасль</string>
+    <string name="filter_text_hint_expected_salary">Ожидаемая зарплата</string>
+    <string name="filter_text_amount">Введите сумму</string>
+    <string name="filter_text_checkbox_amount">Не показывать без зарплаты</string>
+    <string name="filter_text_btn_apply">Применить</string>
+    <string name="filter_text_btn_throw">Сбросить</string>
+
 </resources>
