@@ -44,4 +44,14 @@
     <string name="branch_screen_title">Выбор отрасли</string>
     <string name="branch_text_hint_field">Введите отрасль</string>
 
+    <!-- Вакансии  -->
+    <string name="vacancy_screen_title">Вакансия</string>
+
+    <!-- Команда  -->
+    <string name="team_screen_title">Команда</string>
+    <string name="team_screen_subtitle">Над приложением работали</string>
+    <string name="text_first_student">Никита Ищенко</string>
+    <string name="text_second_student">Евгений Закоптелов</string>
+    <string name="text_third_student">Андрей Кифа</string>
+
 </resources>
