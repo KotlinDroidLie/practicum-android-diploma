@@ -1,6 +1,11 @@
 <resources>
     <string name="app_name">Practicum-Android-Diploma</string>
 
+    <!-- Названия навигации  -->
+    <string name="item_text_main">Главная</string>
+    <string name="item_text_favorite">Избранное</string>
+    <string name="item_text_team">Команда</string>
+
     <!-- Ошибки состояний  -->
     <string name="text_no_internet">Нет интернета</string>
     <string name="text_incorrect_search">Не удалось получить\n\n список вакансий</string>
