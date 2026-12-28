@@ -13,48 +13,59 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.unit.dp
 import ru.practicum.android.diploma.R
 import ru.practicum.android.diploma.core.ui.theme.DiplomaTheme
 
+private const val ScreenVerticalPadding = 19
+private const val ScreenHorizontalPadding = 16
+
 @Composable
 fun TeamInfoScreen(modifier: Modifier = Modifier) {
-    Column(
-        modifier = modifier
-            .fillMaxSize()
-            .background(MaterialTheme.colorScheme.background)
-            .padding(horizontal = 16.dp, vertical = 19.dp)
-    ) {
-        Text(
-            color = MaterialTheme.colorScheme.onBackground,
-            text = stringResource(id = R.string.team_screen_title),
-            style = MaterialTheme.typography.titleLarge
-        )
-        Spacer(modifier = Modifier.height(43.dp))
-        Text(
-            color = MaterialTheme.colorScheme.onBackground,
-            text = stringResource(id = R.string.team_screen_subtitle),
-            style = MaterialTheme.typography.headlineLarge,
-        )
-        Spacer(modifier = Modifier.height(32.dp))
-        Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
+    Scaffold(
+        topBar = {
+            Text(
+                modifier = modifier.padding(
+                    horizontal = ScreenHorizontalPadding.dp,
+                    vertical = ScreenVerticalPadding.dp
+                ),
+                color = MaterialTheme.colorScheme.onBackground,
+                text = stringResource(id = R.string.team_screen_title),
+                style = MaterialTheme.typography.titleLarge
+            )
+        }) { innerPadding ->
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(innerPadding)
+                .padding(horizontal = ScreenHorizontalPadding.dp)
+                .background(MaterialTheme.colorScheme.background)
+        ) {
+            Spacer(modifier = Modifier.height(24.dp))
             Text(
                 color = MaterialTheme.colorScheme.onBackground,
-                text = stringResource(id = R.string.text_first_student),
-                style = MaterialTheme.typography.titleMedium
+                text = stringResource(id = R.string.team_screen_subtitle),
+                style = MaterialTheme.typography.headlineLarge,
             )
-            Text(
-                color = MaterialTheme.colorScheme.onBackground,
-                text = stringResource(id = R.string.text_second_student),
-                style = MaterialTheme.typography.titleMedium
-            )
-            Text(
-                color = MaterialTheme.colorScheme.onBackground,
-                text = stringResource(id = R.string.text_third_student),
-                style = MaterialTheme.typography.titleMedium
-            )
+            Spacer(modifier = Modifier.height(32.dp))
+            Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
+                Text(
+                    color = MaterialTheme.colorScheme.onBackground,
+                    text = stringResource(id = R.string.text_first_student),
+                    style = MaterialTheme.typography.titleMedium
+                )
+                Text(
+                    color = MaterialTheme.colorScheme.onBackground,
+                    text = stringResource(id = R.string.text_second_student),
+                    style = MaterialTheme.typography.titleMedium
+                )
+                Text(
+                    color = MaterialTheme.colorScheme.onBackground,
+                    text = stringResource(id = R.string.text_third_student),
+                    style = MaterialTheme.typography.titleMedium
+                )
+            }
         }
     }
 }
