@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/searchVacancyFragment"
+        android:icon="@drawable/ic_navigation_main_24"
+        android:title="@string/nav_main"/>
+    <item
+        android:id="@+id/favoriteVacancyFragment"
+        android:icon="@drawable/ic_favorites_empty_24"
+        android:title="@string/nav_favourite"/>
+    <item
+        android:id="@+id/teamInfoFragment"
+        android:icon="@drawable/ic_navigation_team_24"
+        android:title="@string/nav_team_info"/>
+</menu>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Practicum-Android-Diploma</string>
+    <string name="nav_main">Main</string>
+    <string name="nav_favourite">Favourite</string>
+    <string name="nav_team_info">Team</string>
+</resources>
