@@ -29,7 +29,7 @@ fun StatePlaceholder(
     modifier: Modifier = Modifier,
     @DrawableRes placeholderRes: Int,
     @StringRes stringRes: Int? = null
-){
+) {
     Column(
         modifier = modifier,
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -53,11 +53,11 @@ fun StatePlaceholder(
 
 @PreviewLightDark
 @Composable
-private fun Preview(){
+private fun Preview() {
     DiplomaTheme {
         Column(
             modifier = Modifier.background(MaterialTheme.colorScheme.background),
-        ){
+        ) {
             StatePlaceholder(
                 placeholderRes = R.drawable.img_no_internet,
                 stringRes = R.string.text_no_internet
