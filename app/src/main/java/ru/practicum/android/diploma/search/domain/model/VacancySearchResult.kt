@@ -1,6 +1,7 @@
-package ru.practicum.android.diploma.core.domain.model
+package ru.practicum.android.diploma.search.domain.model
 
 import androidx.compose.runtime.Immutable
+import ru.practicum.android.diploma.core.domain.model.Vacancy
 
 @Immutable
 data class VacancySearchResult(
