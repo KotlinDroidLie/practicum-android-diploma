@@ -25,17 +25,17 @@ fun VacancySalary.toDisplayString(context: Context): String {
 
 fun getCurrencySymbol(context: Context, currency: String?): String {
     return when (currency?.uppercase()) {
-        "RUR", "RUB" -> context.getString(R.string.currency_rub)
-        "BYR", "BYN" -> context.getString(R.string.currency_byn)
-        "USD" -> context.getString(R.string.currency_usd)
-        "EUR" -> context.getString(R.string.currency_eur)
-        "KZT" -> context.getString(R.string.currency_kzt)
-        "UAH" -> context.getString(R.string.currency_uah)
-        "AZN" -> context.getString(R.string.currency_azn)
-        "UZS" -> context.getString(R.string.currency_uzs)
-        "GEL" -> context.getString(R.string.currency_gel)
-        "KGT" -> context.getString(R.string.currency_kgt)
-        else -> context.getString(R.string.currency_unknown)
+        "RUR", "RUB" -> R.string.currency_rub
+        "BYR", "BYN" -> R.string.currency_byn
+        "USD" -> R.string.currency_usd
+        "EUR" -> R.string.currency_eur
+        "KZT" -> R.string.currency_kzt
+        "UAH" -> R.string.currency_uah
+        "AZN" -> R.string.currency_azn
+        "UZS" -> R.string.currency_uzs
+        "GEL" -> R.string.currency_gel
+        "KGT" -> R.string.currency_kgt
+        else -> R.string.currency_unknown
     }
 }
 
