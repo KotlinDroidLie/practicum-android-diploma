@@ -4,5 +4,5 @@
     <color name="gray">#FFAEAFB4</color>
     <color name="white">#FFFDFDFD</color>
     <color name="black">#FF1A1B22</color>
-    <color name="nav_bar_background">@color/white</color>
+    <color name="background">@color/white</color>
 </resources>
