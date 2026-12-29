@@ -18,7 +18,8 @@ import ru.practicum.android.diploma.util.toDisplay
 
 @Composable
 fun VacancyCard(
-    salary: VacancySalary, modifier: Modifier = Modifier,
+    salary: VacancySalary,
+    modifier: Modifier = Modifier,
     style: TextStyle = MaterialTheme.typography.bodyLarge
 ) {
     val display = salary.toDisplay()
@@ -26,17 +27,30 @@ fun VacancyCard(
     val text = when {
         display.from != null && display.to != null ->
             stringResource(
-                R.string.salary_from_to, display.from, display.to, symbol
+                R.string.salary_from_to,
+                display.from,
+                display.to,
+                symbol
             )
 
         display.from != null ->
-            stringResource(R.string.salary_from, display.from, symbol)
+            stringResource(
+                R.string.salary_from,
+                display.from,
+                symbol
+            )
 
         display.to != null ->
-            stringResource(R.string.salary_to, display.to, symbol)
+            stringResource(
+                R.string.salary_to,
+                display.to,
+                symbol
+            )
 
         else ->
-            stringResource(R.string.salary_not_specified)
+            stringResource(
+                R.string.salary_not_specified
+            )
     }
 
     Text(
@@ -56,13 +70,13 @@ fun VacancyCardPreview() {
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             VacancyCard(
-                salary = VacancySalary(from = 30000, to = 100000, currency = "RUB")
+                salary = VacancySalary(from = 30_000, to = 100_000, currency = "RUB")
             )
             VacancyCard(
-                salary = VacancySalary(from = 50000, currency = "USD")
+                salary = VacancySalary(from = 50_000, currency = "USD")
             )
             VacancyCard(
-                salary = VacancySalary(to = 4000, currency = "GEL")
+                salary = VacancySalary(to = 4_000, currency = "GEL")
             )
             VacancyCard(
                 salary = VacancySalary()
