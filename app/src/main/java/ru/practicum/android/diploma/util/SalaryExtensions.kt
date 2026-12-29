@@ -7,14 +7,14 @@ import java.util.Locale
 
 fun VacancySalary.toDisplayString(context: Context): String {
     val currencySymbol = getCurrencySymbol(context, currency)
-    val toFormatted = to?.formatNumber()
     val fromFormatted = from?.formatNumber()
+    val toFormatted = to?.formatNumber()
 
     return when {
         toFormatted != null && fromFormatted != null -> context.getString(
             R.string.salary_from_to,
-            toFormatted,
             fromFormatted,
+            toFormatted,
             currencySymbol
         )
         toFormatted != null -> context.getString(R.string.salary_to, toFormatted, currencySymbol)
