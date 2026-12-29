@@ -1,4 +1,4 @@
-package ru.practicum.android.diploma.search.ui.components
+package ru.practicum.android.diploma.core.ui.components
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -17,7 +17,7 @@ import ru.practicum.android.diploma.core.ui.theme.DiplomaTheme
 import ru.practicum.android.diploma.util.toDisplay
 
 @Composable
-fun VacancyCard(
+fun VacancySalaryText(
     salary: VacancySalary,
     modifier: Modifier = Modifier,
     style: TextStyle = MaterialTheme.typography.bodyLarge
@@ -63,22 +63,22 @@ fun VacancyCard(
 
 @Composable
 @PreviewLightDark
-fun VacancyCardPreview() {
+fun VacancySalaryTextPreview() {
     DiplomaTheme {
         Column(
             modifier = Modifier.background(MaterialTheme.colorScheme.background),
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            VacancyCard(
+            VacancySalaryText(
                 salary = VacancySalary(from = 30_000, to = 100_000, currency = "RUB")
             )
-            VacancyCard(
+            VacancySalaryText(
                 salary = VacancySalary(from = 50_000, currency = "USD")
             )
-            VacancyCard(
+            VacancySalaryText(
                 salary = VacancySalary(to = 4_000, currency = "GEL")
             )
-            VacancyCard(
+            VacancySalaryText(
                 salary = VacancySalary()
             )
         }
