@@ -1,29 +1,22 @@
 package ru.practicum.android.diploma.util
 
-import android.content.Context
 import ru.practicum.android.diploma.R
 import ru.practicum.android.diploma.core.domain.model.VacancySalary
+import ru.practicum.android.diploma.search.ui.state.SalaryDisplay
 import java.util.Locale
 
-fun VacancySalary.toDisplayString(context: Context): String {
-    val currencySymbol = getCurrencySymbol(context, currency)
+fun VacancySalary.toDisplay(): SalaryDisplay {
     val fromFormatted = from?.formatNumber()
     val toFormatted = to?.formatNumber()
 
-    return when {
-        toFormatted != null && fromFormatted != null -> context.getString(
-            R.string.salary_from_to,
-            fromFormatted,
-            toFormatted,
-            currencySymbol
-        )
-        toFormatted != null -> context.getString(R.string.salary_to, toFormatted, currencySymbol)
-        fromFormatted != null -> context.getString(R.string.salary_from, fromFormatted, currencySymbol)
-        else -> context.getString(R.string.salary_not_specified)
-    }
+    return SalaryDisplay(
+        from = fromFormatted,
+        to = toFormatted,
+        currencySymbol = getCurrencySymbol(currency)
+    )
 }
 
-fun getCurrencySymbol(context: Context, currency: String?): String {
+fun getCurrencySymbol(currency: String?): Int {
     return when (currency?.uppercase()) {
         "RUR", "RUB" -> R.string.currency_rub
         "BYR", "BYN" -> R.string.currency_byn
