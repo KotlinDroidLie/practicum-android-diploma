@@ -1,0 +1,72 @@
+package ru.practicum.android.diploma.search.ui.components
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.tooling.preview.PreviewLightDark
+import androidx.compose.ui.unit.dp
+import ru.practicum.android.diploma.R
+import ru.practicum.android.diploma.core.domain.model.VacancySalary
+import ru.practicum.android.diploma.core.ui.theme.DiplomaTheme
+import ru.practicum.android.diploma.util.toDisplay
+
+@Composable
+fun VacancyCard(
+    salary: VacancySalary, modifier: Modifier = Modifier,
+    style: TextStyle = MaterialTheme.typography.bodyLarge
+) {
+    val display = salary.toDisplay()
+    val symbol = stringResource(display.currencySymbol)
+    val text = when {
+        display.from != null && display.to != null ->
+            stringResource(
+                R.string.salary_from_to, display.from, display.to, symbol
+            )
+
+        display.from != null ->
+            stringResource(R.string.salary_from, display.from, symbol)
+
+        display.to != null ->
+            stringResource(R.string.salary_to, display.to, symbol)
+
+        else ->
+            stringResource(R.string.salary_not_specified)
+    }
+
+    Text(
+        modifier = modifier,
+        text = text,
+        color = MaterialTheme.colorScheme.onBackground,
+        style = style
+    )
+}
+
+@Composable
+@PreviewLightDark
+fun VacancyCardPreview() {
+    DiplomaTheme {
+        Column(
+            modifier = Modifier.background(MaterialTheme.colorScheme.background),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            VacancyCard(
+                salary = VacancySalary(from = 30000, to = 100000, currency = "RUB")
+            )
+            VacancyCard(
+                salary = VacancySalary(from = 50000, currency = "USD")
+            )
+            VacancyCard(
+                salary = VacancySalary(to = 4000, currency = "GEL")
+            )
+            VacancyCard(
+                salary = VacancySalary()
+            )
+        }
+    }
+}
