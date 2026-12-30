@@ -1,6 +1,7 @@
 package ru.practicum.android.diploma.util
 
 import ru.practicum.android.diploma.R
+import ru.practicum.android.diploma.core.domain.model.Currency
 import ru.practicum.android.diploma.core.domain.model.VacancySalary
 import ru.practicum.android.diploma.search.ui.state.SalaryDisplay
 import java.util.Locale
@@ -16,19 +17,19 @@ fun VacancySalary.toDisplay(): SalaryDisplay {
     )
 }
 
-private fun getCurrencySymbol(currency: String?): Int {
-    return when (currency?.uppercase()) {
-        "RUR", "RUB" -> R.string.currency_rub
-        "BYR", "BYN" -> R.string.currency_byn
-        "USD" -> R.string.currency_usd
-        "EUR" -> R.string.currency_eur
-        "KZT" -> R.string.currency_kzt
-        "UAH" -> R.string.currency_uah
-        "AZN" -> R.string.currency_azn
-        "UZS" -> R.string.currency_uzs
-        "GEL" -> R.string.currency_gel
-        "KGT" -> R.string.currency_kgt
-        else -> R.string.currency_unknown
+private fun getCurrencySymbol(currency: Currency?): Int {
+    return when (currency) {
+        Currency.RUB, Currency.RUR -> R.string.currency_rub
+        Currency.USD -> R.string.currency_usd
+        Currency.EUR -> R.string.currency_eur
+        Currency.KZT -> R.string.currency_kzt
+        Currency.UAH -> R.string.currency_uah
+        Currency.AZN -> R.string.currency_azn
+        Currency.UZS -> R.string.currency_uzs
+        Currency.GEL -> R.string.currency_gel
+        Currency.KGT -> R.string.currency_kgt
+        Currency.BYR, Currency.BYN -> R.string.currency_byn
+        null -> R.string.currency_unknown
     }
 }
 
