@@ -6,5 +6,5 @@ import androidx.compose.runtime.Immutable
 data class VacancySalary(
     val from: Int? = null,
     val to: Int? = null,
-    val currency: String? = null,
+    val currency: Currency? = null,
 )
