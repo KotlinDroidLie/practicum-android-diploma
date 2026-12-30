@@ -38,8 +38,8 @@ detekt = "1.23.8"
 detektTwitterComposeRules = "0.0.26"
 
 # Retrofit
-retrofit = "2.11.0"
-okhttp = "4.12.0"
+retrofit = "3.0.0"
+okhttp = "5.4.0"
 
 [libraries]
 
