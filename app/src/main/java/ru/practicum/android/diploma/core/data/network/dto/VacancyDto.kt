@@ -1,10 +1,10 @@
 package ru.practicum.android.diploma.core.data.network.dto
 
-data class VacancyCardDto(
+data class VacancyDto(
     val id: String,
     val name: String,
     val company: String? = null,
     val city: String? = null,
-    val salary: VacancyCardSalaryDto? = null,
+    val salary: VacancySalaryDto? = null,
     val logo: String? = null
 )
