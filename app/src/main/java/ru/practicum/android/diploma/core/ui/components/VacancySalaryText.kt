@@ -23,45 +23,41 @@ fun VacancySalaryText(
     modifier: Modifier = Modifier,
     style: TextStyle = MaterialTheme.typography.bodyLarge
 ) {
-    if (salary == null) {
-        Text(
-            modifier = modifier,
-            text = stringResource(R.string.salary_not_specified),
-            color = MaterialTheme.colorScheme.onBackground,
-            style = style
+    val text = if (salary == null) {
+        stringResource(
+            R.string.salary_not_specified
         )
-        return
-    }
+    } else {
+        val display = salary.toDisplay()
+        val symbol = stringResource(display.currencySymbol)
+        when {
+            display.from != null && display.to != null ->
+                stringResource(
+                    R.string.salary_from_to,
+                    display.from,
+                    display.to,
+                    symbol
+                )
 
-    val display = salary.toDisplay()
-    val symbol = stringResource(display.currencySymbol)
-    val text = when {
-        display.from != null && display.to != null ->
-            stringResource(
-                R.string.salary_from_to,
-                display.from,
-                display.to,
-                symbol
-            )
+            display.from != null ->
+                stringResource(
+                    R.string.salary_from,
+                    display.from,
+                    symbol
+                )
 
-        display.from != null ->
-            stringResource(
-                R.string.salary_from,
-                display.from,
-                symbol
-            )
+            display.to != null ->
+                stringResource(
+                    R.string.salary_to,
+                    display.to,
+                    symbol
+                )
 
-        display.to != null ->
-            stringResource(
-                R.string.salary_to,
-                display.to,
-                symbol
-            )
-
-        else ->
-            stringResource(
-                R.string.salary_not_specified
-            )
+            else ->
+                stringResource(
+                    R.string.salary_not_specified
+                )
+        }
     }
 
     Text(
