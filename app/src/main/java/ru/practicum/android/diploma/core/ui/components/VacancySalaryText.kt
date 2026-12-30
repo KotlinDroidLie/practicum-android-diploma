@@ -12,16 +12,27 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.unit.dp
 import ru.practicum.android.diploma.R
+import ru.practicum.android.diploma.core.domain.model.Currency
 import ru.practicum.android.diploma.core.domain.model.VacancySalary
 import ru.practicum.android.diploma.core.ui.theme.DiplomaTheme
 import ru.practicum.android.diploma.util.toDisplay
 
 @Composable
 fun VacancySalaryText(
-    salary: VacancySalary,
+    salary: VacancySalary?,
     modifier: Modifier = Modifier,
     style: TextStyle = MaterialTheme.typography.bodyLarge
 ) {
+    if (salary == null) {
+        Text(
+            modifier = modifier,
+            text = stringResource(R.string.salary_not_specified),
+            color = MaterialTheme.colorScheme.onBackground,
+            style = style
+        )
+        return
+    }
+
     val display = salary.toDisplay()
     val symbol = stringResource(display.currencySymbol)
     val text = when {
@@ -70,13 +81,13 @@ fun VacancySalaryTextPreview() {
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             VacancySalaryText(
-                salary = VacancySalary(from = 30_000, to = 100_000, currency = "RUB")
+                salary = VacancySalary(from = 30_000, to = 100_000, currency = Currency.RUB)
             )
             VacancySalaryText(
-                salary = VacancySalary(from = 50_000, currency = "USD")
+                salary = VacancySalary(from = 50_000, currency = Currency.USD)
             )
             VacancySalaryText(
-                salary = VacancySalary(to = 4_000, currency = "GEL")
+                salary = VacancySalary(to = 4_000, currency = Currency.GEL)
             )
             VacancySalaryText(
                 salary = VacancySalary()
