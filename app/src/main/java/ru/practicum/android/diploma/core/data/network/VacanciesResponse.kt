@@ -1,11 +1,13 @@
 package ru.practicum.android.diploma.core.data.network
 
-import com.google.gson.annotations.SerializedName
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
 import ru.practicum.android.diploma.core.data.network.dto.VacancyDto
 
+@Serializable
 data class VacanciesResponse(
-    @SerializedName("found") val found: Int? = null,
-    @SerializedName("pages") val pages: Int? = null,
-    @SerializedName("page") val page: Int? = null,
-    @SerializedName("items") val items: List<VacancyDto>? = null
+    @SerialName("found") val found: Int? = null,
+    @SerialName("pages") val pages: Int? = null,
+    @SerialName("page") val page: Int? = null,
+    @SerialName("items") val items: List<VacancyDto>? = null
 ) : Response()
