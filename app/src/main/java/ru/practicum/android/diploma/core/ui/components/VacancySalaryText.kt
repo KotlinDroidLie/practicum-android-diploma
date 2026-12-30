@@ -74,7 +74,7 @@ fun VacancySalaryText(
 
 @Composable
 @PreviewLightDark
-fun VacancySalaryTextPreview() {
+private fun Preview() {
     DiplomaTheme {
         Column(
             modifier = Modifier.background(MaterialTheme.colorScheme.background),
