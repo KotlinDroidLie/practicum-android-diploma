@@ -16,7 +16,7 @@ fun VacancySalary.toDisplay(): SalaryDisplay {
     )
 }
 
-fun getCurrencySymbol(currency: String?): Int {
+private fun getCurrencySymbol(currency: String?): Int {
     return when (currency?.uppercase()) {
         "RUR", "RUB" -> R.string.currency_rub
         "BYR", "BYN" -> R.string.currency_byn
