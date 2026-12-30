@@ -41,7 +41,6 @@ detektTwitterComposeRules = "0.0.26"
 retrofit = "3.0.0"
 okhttp = "5.4.0"
 kotlinxSerializationJson = "1.13.0"
-retrofitKotlinxSerialization = "1.0.0"
 
 [libraries]
 
@@ -90,10 +89,9 @@ staticAnalysis-detektTwitterComposeRules = { module = "com.twitter.compose.rules
 
 # Retrofit
 retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
-kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version = "1.13.0" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerializationJson" }
 retrofit-converter-kotlinx-serialization = { module = "com.squareup.retrofit2:converter-kotlinx-serialization", version.ref = "retrofit" }
 okhttp-logging-interceptor = { module = "com.squareup.okhttp3:logging-interceptor", version.ref = "okhttp" }
-
 [plugins]
 compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 
