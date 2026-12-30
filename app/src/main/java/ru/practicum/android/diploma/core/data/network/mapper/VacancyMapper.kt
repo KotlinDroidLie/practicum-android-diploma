@@ -10,7 +10,7 @@ fun VacancyDto.toDomain(): Vacancy {
         name = name,
         company = company,
         city = city,
-        salary = salary?.toDomain() ?: VacancySalary(),
+        salary = salary?.toDomain(),
         logoUrl = logo
     )
 }
