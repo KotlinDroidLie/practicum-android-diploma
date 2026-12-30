@@ -26,6 +26,23 @@
         <item quantity="other">Найдено %d вакансий</item>
     </plurals>
 
+    <string name="currency_rub">₽</string>
+    <string name="currency_byn">Br</string>
+    <string name="currency_usd">$</string>
+    <string name="currency_eur">€</string>
+    <string name="currency_kzt">₸</string>
+    <string name="currency_uah">₴</string>
+    <string name="currency_azn">₼</string>
+    <string name="currency_uzs">сўм</string>
+    <string name="currency_gel">₾</string>
+    <string name="currency_kgt">сом</string>
+    <string name="currency_unknown">у.е.</string>
+
+    <string name="salary_from_to">от %1$s до %2$s %3$s</string>
+    <string name="salary_from">от %1$s %2$s</string>
+    <string name="salary_to">до %1$s %2$s</string>
+    <string name="salary_not_specified">Зарплата не указана</string>
+
     <!-- Фильтрация  -->
     <string name="filter_screen_title">Настройки фильтрации</string>
     <string name="filter_text_label_work">Место работы</string>
