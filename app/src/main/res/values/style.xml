@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Widget.App.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/background</item>
+        <item name="itemTextColor">@color/nav_selector</item>
+        <item name="itemIconTint">@color/nav_selector</item>
+        <item name="itemRippleColor">@android:color/transparent</item>
+        <item name="itemActiveIndicatorStyle">@null</item>
+        <item name="itemTextAppearanceActive">@style/TextAppearance.App.BottomNav</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.App.BottomNav</item>
+    </style>
+
+    <style name="TextAppearance.App.BottomNav" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+</resources>

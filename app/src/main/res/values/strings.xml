@@ -1,3 +1,82 @@
 <resources>
     <string name="app_name">Practicum-Android-Diploma</string>
+
+    <!-- Названия навигации  -->
+    <string name="item_text_main">Главная</string>
+    <string name="item_text_favorite">Избранное</string>
+    <string name="item_text_team">Команда</string>
+
+    <!-- Ошибки состояний  -->
+    <string name="text_no_internet">Нет интернета</string>
+    <string name="text_incorrect_search">Не удалось получить\n\n список вакансий</string>
+    <string name="text_incorrect_search_region">Такого региона нет</string>
+    <string name="text_empty_region">Не удалось получить список</string>
+    <string name="text_empty_vacancy">Вакансия не найдена или\n\n удалена</string>
+    <string name="text_error_server">Ошибка сервера</string>
+    <string name="text_empty_favorites">Список пуст</string>
+    <string name="text_error_favorites">Не удалось получить список вакансий</string>
+
+    <!-- Поиск  -->
+    <string name="search_screen_title">Поиск вакансий</string>
+    <string name="search_text_hint_field">Введите запрос</string>
+    <plurals name="number_vacancy_found">
+        <item quantity="one">Найдена %d вакансия</item>
+        <item quantity="few">Найдены %d вакансии</item>
+        <item quantity="many">Найдено %d вакансий</item>
+        <item quantity="other">Найдено %d вакансий</item>
+    </plurals>
+
+    <string name="currency_rub">₽</string>
+    <string name="currency_byn">Br</string>
+    <string name="currency_usd">$</string>
+    <string name="currency_eur">€</string>
+    <string name="currency_kzt">₸</string>
+    <string name="currency_uah">₴</string>
+    <string name="currency_azn">₼</string>
+    <string name="currency_uzs">сўм</string>
+    <string name="currency_gel">₾</string>
+    <string name="currency_kgt">сом</string>
+    <string name="currency_unknown">у.е.</string>
+
+    <string name="salary_from_to">от %1$s до %2$s %3$s</string>
+    <string name="salary_from">от %1$s %2$s</string>
+    <string name="salary_to">до %1$s %2$s</string>
+    <string name="salary_not_specified">Зарплата не указана</string>
+
+    <!-- Фильтрация  -->
+    <string name="filter_screen_title">Настройки фильтрации</string>
+    <string name="filter_text_label_work">Место работы</string>
+    <string name="filter_text_label_branch">Отрасль</string>
+    <string name="filter_text_hint_expected_salary">Ожидаемая зарплата</string>
+    <string name="filter_text_amount">Введите сумму</string>
+    <string name="filter_text_checkbox_amount">Не показывать без зарплаты</string>
+    <string name="filter_text_btn_apply">Применить</string>
+    <string name="filter_text_btn_throw">Сбросить</string>
+
+    <string name="place_work_screen_title">Выбор места работы</string>
+    <string name="place_work_label_country">Страна</string>
+    <string name="place_work_label_region">Регион</string>
+    <string name="place_work_btn_choose">Выбрать</string>
+
+    <string name="country_screen_title">Выбор страны</string>
+
+    <string name="region_screen_title">Выбор региона</string>
+    <string name="region_text_hint_field">Введите регион</string>
+
+    <string name="branch_screen_title">Выбор отрасли</string>
+    <string name="branch_text_hint_field">Введите отрасль</string>
+
+    <!-- Вакансии  -->
+    <string name="vacancy_screen_title">Вакансия</string>
+
+    <!-- Команда  -->
+    <string name="team_screen_title">Команда</string>
+    <string name="team_screen_subtitle">Над приложением работали</string>
+    <string name="text_first_student">Никита Ищенко</string>
+    <string name="text_second_student">Евгений Закоптелов</string>
+    <string name="text_third_student">Андрей Кифа</string>
+
+    <!-- Заглушки экранов  -->
+    <string name="placeholder_screen_vacancy">Экран поиска вакансий</string>
+    <string name="placeholder_screen_favourite">Экран избранных вакансий</string>
 </resources>
