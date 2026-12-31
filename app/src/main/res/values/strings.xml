@@ -76,4 +76,7 @@
     <string name="text_second_student">Евгений Закоптелов</string>
     <string name="text_third_student">Андрей Кифа</string>
 
+    <!-- Заглушки экранов  -->
+    <string name="placeholder_screen_vacancy">Экран поиска вакансий</string>
+    <string name="placeholder_screen_favourite">Экран избранных вакансий</string>
 </resources>
